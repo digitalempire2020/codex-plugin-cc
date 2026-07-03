@@ -1,0 +1,45 @@
+{
+  "run_date_sgt": "2026-06-17",
+  "snapshot_date_sgt": "2026-06-16",
+  "status": "complete_fixture_live_ghl_join",
+  "accounts": [
+    "act_580611806455331",
+    "act_1326951114665034"
+  ],
+  "campaign_extracts": [
+    {
+      "path": "sample-meta-campaign-daily-standard.json",
+      "kind": "meta_campaign_daily"
+    }
+  ],
+  "ghl_extracts": [
+    {
+      "path": "sample-ghl-attribution-extract.json",
+      "kind": "ghl_attribution_join"
+    }
+  ],
+  "exclusions": [
+    {
+      "type": "campaign",
+      "account_id": "act_1326951114665034",
+      "campaign_id": "120242670902740766",
+      "campaign_name": "Eye-Rejuvenation_SG_May-2026_Interests_Conversions_45-64_ABO",
+      "reason": "User confirmed hacked campaign belongs to attacker.",
+      "status": "active"
+    }
+  ],
+  "retry_outcome": {
+    "chunked_retry_succeeded": true
+  },
+  "ghl_join": {
+    "status": "joined_live"
+  },
+  "actions": [
+    "Protect Brazilian SHR Broad video spend.",
+    "Keep Eye Rejuvenation Men separate from Eye Rejuvenation."
+  ],
+  "data_quality": [
+    "Fixture data for runner validation.",
+    "Fixture GHL attribution extract is joined at treatment level and carries campaign/adset/ad match coverage."
+  ]
+}

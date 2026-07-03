@@ -1,0 +1,295 @@
+{
+  "generated_at": "2026-06-17T12:00:00+00:00",
+  "location_id": "3EKaa5bTWZrHhRnlZVJG",
+  "snapshot_date_sgt": "2026-06-16",
+  "status": "joined_live",
+  "method": {
+    "client": "fixture",
+    "no_pii_saved": true
+  },
+  "coverage": {
+    "contacts": {
+      "contacts_kept": 8
+    },
+    "opportunities_fetched": 3,
+    "selected_calendars": 2,
+    "calendar_events_fetched": 5
+  },
+  "maturity_windows": {
+    "d3_booking": {
+      "since": "2026-06-13",
+      "until": "2026-06-13",
+      "cohort_dates": ["2026-06-13"],
+      "basis": "contact cohort created 3 days before snapshot; outcomes counted through D+3",
+      "window_type": "maturity",
+      "label": "D+3 booking maturity",
+      "purpose": "first mature contact-to-appointment booking checkpoint",
+      "allowed_decisions": "booking-quality hold, rotate, refresh, or cautious trim",
+      "maturity_status": "mature",
+      "cohort_age_days": 3,
+      "outcome_cutoff_age_days": 3,
+      "spend_join": "acquisition_cohort"
+    },
+    "d3_booking_baseline_7d": {
+      "since": "2026-06-06",
+      "until": "2026-06-12",
+      "cohort_dates": ["2026-06-06", "2026-06-07", "2026-06-08", "2026-06-09", "2026-06-10", "2026-06-11", "2026-06-12"],
+      "basis": "prior 7 contact cohorts before d3_booking; outcomes counted only through each contact's D+3 matched-age cutoff",
+      "window_type": "maturity_baseline",
+      "label": "D+3 booking maturity prior-7 baseline",
+      "purpose": "matched-age prior-7 baseline for first mature contact-to-appointment booking checkpoint",
+      "allowed_decisions": "comparison baseline only",
+      "maturity_status": "baseline",
+      "cohort_age_days": 3,
+      "outcome_cutoff_age_days": 3,
+      "spend_join": "acquisition_cohort",
+      "baseline_for": "d3_booking"
+    },
+    "d21_appointment_window": {
+      "since": "2026-05-26",
+      "until": "2026-05-26",
+      "cohort_dates": ["2026-05-26"],
+      "basis": "contact cohort created 21 days before snapshot; outcomes counted through D+21",
+      "window_type": "maturity",
+      "label": "D+21 appointment-window early read",
+      "purpose": "early read on the 3-week appointment window",
+      "allowed_decisions": "funnel leakage investigation; no final appointment-window decision alone",
+      "maturity_status": "early_window",
+      "cohort_age_days": 21,
+      "outcome_cutoff_age_days": 21,
+      "spend_join": "acquisition_cohort"
+    },
+    "d24_appointment_window": {
+      "since": "2026-05-23",
+      "until": "2026-05-23",
+      "cohort_dates": ["2026-05-23"],
+      "basis": "contact cohort created 24 days before snapshot; outcomes counted through D+24",
+      "window_type": "maturity",
+      "label": "D+24 mature appointment-window read",
+      "purpose": "mature appointment-window read allowing 3-day booking lag plus 3-week appointment window",
+      "allowed_decisions": "appointment-window quality, funnel leakage, treatment-level budget confidence",
+      "maturity_status": "mature",
+      "cohort_age_days": 24,
+      "outcome_cutoff_age_days": 24,
+      "spend_join": "acquisition_cohort"
+    },
+    "d24_appointment_window_baseline_7d": {
+      "since": "2026-05-16",
+      "until": "2026-05-22",
+      "cohort_dates": ["2026-05-16", "2026-05-17", "2026-05-18", "2026-05-19", "2026-05-20", "2026-05-21", "2026-05-22"],
+      "basis": "prior 7 contact cohorts before d24_appointment_window; outcomes counted only through each contact's D+24 matched-age cutoff",
+      "window_type": "maturity_baseline",
+      "label": "D+24 mature appointment-window read prior-7 baseline",
+      "purpose": "matched-age prior-7 baseline for mature appointment-window read",
+      "allowed_decisions": "comparison baseline only",
+      "maturity_status": "baseline",
+      "cohort_age_days": 24,
+      "outcome_cutoff_age_days": 24,
+      "spend_join": "acquisition_cohort",
+      "baseline_for": "d24_appointment_window"
+    },
+    "d30_revenue": {
+      "since": "2026-05-17",
+      "until": "2026-05-17",
+      "cohort_dates": ["2026-05-17"],
+      "basis": "contact cohort created 30 days before snapshot; outcomes counted through D+30",
+      "window_type": "maturity",
+      "label": "D+30 revenue maturity",
+      "purpose": "core mature sales-quality and ROAS read",
+      "allowed_decisions": "scale/protect, pause, or budget reallocation using cohort spend",
+      "maturity_status": "mature",
+      "cohort_age_days": 30,
+      "outcome_cutoff_age_days": 30,
+      "spend_join": "acquisition_cohort"
+    },
+    "d30_revenue_baseline_7d": {
+      "since": "2026-05-10",
+      "until": "2026-05-16",
+      "cohort_dates": ["2026-05-10", "2026-05-11", "2026-05-12", "2026-05-13", "2026-05-14", "2026-05-15", "2026-05-16"],
+      "basis": "prior 7 contact cohorts before d30_revenue; outcomes counted only through each contact's D+30 matched-age cutoff",
+      "window_type": "maturity_baseline",
+      "label": "D+30 revenue maturity prior-7 baseline",
+      "purpose": "matched-age prior-7 baseline for core mature sales-quality and ROAS read",
+      "allowed_decisions": "comparison baseline only",
+      "maturity_status": "baseline",
+      "cohort_age_days": 30,
+      "outcome_cutoff_age_days": 30,
+      "spend_join": "acquisition_cohort",
+      "baseline_for": "d30_revenue"
+    }
+  },
+  "treatment_metrics": {
+    "Brazilian SHR": {
+      "snapshot": {
+        "contacts": 2,
+        "appointments_booked": 1,
+        "shows": 1,
+        "claimed_sales": 1,
+        "revenue": 888,
+        "matched_campaign_contacts": 2,
+        "matched_adset_contacts": 2,
+        "matched_ad_contacts": 1,
+        "unmatched_contacts": 0
+      },
+      "trend_3d": {
+        "contacts": 3,
+        "appointments_booked": 2,
+        "shows": 1,
+        "claimed_sales": 1,
+        "revenue": 888,
+        "matched_campaign_contacts": 3,
+        "matched_adset_contacts": 3,
+        "matched_ad_contacts": 2,
+        "unmatched_contacts": 0
+      },
+      "baseline_7d": {
+        "contacts": 1,
+        "appointments_booked": 1,
+        "shows": 0,
+        "claimed_sales": 0,
+        "revenue": 0,
+        "matched_campaign_contacts": 1,
+        "matched_adset_contacts": 1,
+        "matched_ad_contacts": 0,
+        "unmatched_contacts": 0
+      },
+      "d3_booking": {
+        "contacts": 2,
+        "appointments_booked": 1,
+        "shows": 0,
+        "claimed_sales": 0,
+        "revenue": 0,
+        "matched_campaign_contacts": 2,
+        "matched_adset_contacts": 2,
+        "matched_ad_contacts": 1,
+        "unmatched_contacts": 0
+      },
+      "d3_booking_baseline_7d": {
+        "contacts": 4,
+        "appointments_booked": 3,
+        "shows": 1,
+        "claimed_sales": 0,
+        "revenue": 0,
+        "matched_campaign_contacts": 4,
+        "matched_adset_contacts": 4,
+        "matched_ad_contacts": 2,
+        "unmatched_contacts": 0
+      },
+      "d21_appointment_window": {
+        "contacts": 1,
+        "appointments_booked": 1,
+        "shows": 1,
+        "claimed_sales": 0,
+        "revenue": 0,
+        "matched_campaign_contacts": 1,
+        "matched_adset_contacts": 1,
+        "matched_ad_contacts": 1,
+        "unmatched_contacts": 0
+      },
+      "d24_appointment_window": {
+        "contacts": 1,
+        "appointments_booked": 1,
+        "shows": 1,
+        "claimed_sales": 1,
+        "revenue": 888,
+        "matched_campaign_contacts": 1,
+        "matched_adset_contacts": 1,
+        "matched_ad_contacts": 1,
+        "unmatched_contacts": 0
+      },
+      "d24_appointment_window_baseline_7d": {
+        "contacts": 3,
+        "appointments_booked": 2,
+        "shows": 1,
+        "claimed_sales": 1,
+        "revenue": 500,
+        "matched_campaign_contacts": 3,
+        "matched_adset_contacts": 3,
+        "matched_ad_contacts": 1,
+        "unmatched_contacts": 0
+      },
+      "d30_revenue": {
+        "contacts": 1,
+        "appointments_booked": 1,
+        "shows": 1,
+        "claimed_sales": 1,
+        "revenue": 1200,
+        "matched_campaign_contacts": 1,
+        "matched_adset_contacts": 1,
+        "matched_ad_contacts": 1,
+        "unmatched_contacts": 0
+      },
+      "d30_revenue_baseline_7d": {
+        "contacts": 2,
+        "appointments_booked": 2,
+        "shows": 1,
+        "claimed_sales": 1,
+        "revenue": 700,
+        "matched_campaign_contacts": 2,
+        "matched_adset_contacts": 2,
+        "matched_ad_contacts": 1,
+        "unmatched_contacts": 0
+      }
+    },
+    "Eye Rejuvenation Men": {
+      "snapshot": {
+        "contacts": 1,
+        "appointments_booked": 1,
+        "shows": 0,
+        "claimed_sales": 0,
+        "revenue": 0,
+        "matched_campaign_contacts": 1,
+        "matched_adset_contacts": 1,
+        "matched_ad_contacts": 1,
+        "unmatched_contacts": 0
+      },
+      "trend_3d": {
+        "contacts": 1,
+        "appointments_booked": 1,
+        "shows": 0,
+        "claimed_sales": 0,
+        "revenue": 0,
+        "matched_campaign_contacts": 1,
+        "matched_adset_contacts": 1,
+        "matched_ad_contacts": 1,
+        "unmatched_contacts": 0
+      },
+      "baseline_7d": {
+        "contacts": 0,
+        "appointments_booked": 0,
+        "shows": 0,
+        "claimed_sales": 0,
+        "revenue": 0,
+        "matched_campaign_contacts": 0,
+        "matched_adset_contacts": 0,
+        "matched_ad_contacts": 0,
+        "unmatched_contacts": 0
+      }
+    }
+  },
+  "campaign_metrics": [
+    {
+      "window": "d30_revenue",
+      "id": "bshr-1",
+      "name": "Brazilian-SHR_SG_June-2026_Broad_21-55_F_Lead_ABO_03.06.26",
+      "metrics": {
+        "contacts": 1,
+        "appointments_booked": 1,
+        "shows": 1,
+        "claimed_sales": 1,
+        "revenue": 1200,
+        "matched_campaign_contacts": 1,
+        "matched_adset_contacts": 1,
+        "matched_ad_contacts": 1,
+        "unmatched_contacts": 0
+      }
+    }
+  ],
+  "adset_metrics": [],
+  "ad_metrics": [],
+  "data_quality": [
+    "Fixture GHL attribution extract for lag-aware runner validation.",
+    "Mature baselines use matched-age cohort cutoffs.",
+    "No PII is included."
+  ]
+}
